@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "oneconfig_stub",
+  "provides": [
+    "oneconfigv1"
+  ],
+  "version": "1.10.4",
+  "name": "OneConfig Stub (unofficial)",
+  "description": "Unofficial minimal stand-in for the few OneConfig classes Polydium calls, without any GUI. Not affiliated with Polyfrost.",
+  "environment": "client",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "polydium": "*"
+  },
+  "breaks": {
+    "oneconfig": "*"
+  },
+  "license": "MIT"
+}
