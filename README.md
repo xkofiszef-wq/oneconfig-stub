@@ -14,7 +14,7 @@ This is an independent, clean implementation of those class and method signature
 
 - Polydium's settings cannot be changed (no menu, no settings file). What Polydium turns on by default works.
 - A new Polydium version may call other OneConfig classes. Then the game crashes with `NoClassDefFoundError` or `NoSuchMethodError`.
-- Checked with Polydium 1.4.25 on Minecraft 1.21.11. On 26.x it starts, but Polydium itself crashed on one machine with `VK_ERROR_DEVICE_LOST`.
+- Provides `oneconfigv1` 1.12.1 (Polydium 1.4.46 asks for 1.11.2 or newer). Works on Minecraft 1.21.11 and 26.1.2 to 26.4 (the stub itself does not touch Minecraft). Checked with Polydium 1.4.25 on 1.21.11 and 1.4.46 on 26.1.2 and 26.4; Polydium itself crashed on one machine on 26.2/26.3 with `VK_ERROR_DEVICE_LOST`.
 
 ## Build
 
