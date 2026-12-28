@@ -15,6 +15,11 @@ public abstract class Config {
 		this.category = category;
 	}
 
+	/** Polydium 1.5 and later pass an icon path as the second argument; the stub has no GUI, so it is dropped. */
+	public Config(String id, String icon, String title, Category category) {
+		this(id, title, category);
+	}
+
 	protected abstract Tree makeTree();
 
 	/** Loads nothing: the settings keep their default values. */
